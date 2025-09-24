@@ -1,0 +1,6 @@
+@desafio_exceções_HostAddress = http://localhost:5135
+
+GET {{desafio_exceções_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
